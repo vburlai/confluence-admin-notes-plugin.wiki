@@ -23,7 +23,7 @@ Adding notes to plugins is currently implemented.
 
 Go to 'Administration' -> 'Add-ons' -> 'Manage add-ons'.
 You will notice Confluence Admin Notes icon at the right side.
-![Confluence Admin Notes drop-down](https://raw.githubusercontent.com/vburlai/confluence-admin-notes-plugin/master/src/main/resources/images/screenshot1.jpg)
+![Confluence Admin Notes drop-down](https://raw.githubusercontent.com/vburlai/confluence-admin-notes-plugin/master/src/main/resources/images/screenshot1.png)
 
 It shows you notes there where created.
 To add notes you may want to click the '![Add notes](https://raw.githubusercontent.com/vburlai/confluence-admin-notes-plugin/master/src/main/resources/images/addNotes.png) Add notes' button near the plugin name in 'Manage add-ons' list.
